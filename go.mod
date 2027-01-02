@@ -6,7 +6,7 @@ require (
 	github.com/aristanetworks/goarista v0.0.0-20241115153057-bd75d7f26a44
 	github.com/gonum/stat v0.0.0-20181125101827-41a0da705a5b
 	github.com/johnsonjh/jleveldb v0.0.0-20241220124748-f83aa995f7fd
-	golang.org/x/sync v0.20.0
+	golang.org/x/sync v0.21.0
 	gonum.org/v1/plot v0.9.1-0.20210808134851-25f6989b7a31
 )
 
@@ -28,7 +28,7 @@ require (
 	golang.org/x/image v0.41.0 // indirect
 	golang.org/x/net v0.55.0 // indirect
 	golang.org/x/sys v0.45.0 // indirect
-	golang.org/x/text v0.37.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/fsnotify.v1 v1.4.7 // indirect
 	rsc.io/pdf v0.1.2-0.20180525050209-c47d69cf462f // indirect
 )
